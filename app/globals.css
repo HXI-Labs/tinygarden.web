@@ -7,8 +7,53 @@
   src: url("/font.otf") format("opentype");
 }
 
+@font-face {
+  font-family: "TifoTrial-Bologna";
+  src: url("/fonts/TifoTrial-Bologna.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "TifoTrial-Milano";
+  src: url("/fonts/TifoTrial-Milano.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "TifoTrial-Roma";
+  src: url("/fonts/TifoTrial-Roma.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "TifoTrial-Palermo";
+  src: url("/fonts/TifoTrial-Palermo.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "TifoTrial-Venezia";
+  src: url("/fonts/TifoTrial-Venezia.otf") format("opentype");
+}
+
 .sugar {
   font-family: "Sugar", sans-serif;
+}
+
+.tifo-bologna {
+  font-family: "TifoTrial-Bologna", sans-serif;
+}
+
+.tifo-milano {
+  font-family: "TifoTrial-Milano", sans-serif;
+}
+
+.tifo-roma {
+  font-family: "TifoTrial-Roma", sans-serif;
+}
+
+.tifo-palermo {
+  font-family: "TifoTrial-Palermo", sans-serif;
+}
+
+.tifo-venezia {
+  font-family: "TifoTrial-Venezia", sans-serif;
 }
 
 * {

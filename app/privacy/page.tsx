@@ -7,19 +7,19 @@ const PrivacyPolicy = () => {
     return (
         <div className="w-full min-h-screen px-10 md:px-60 pt-32 pb-20 bg-white flex-col justify-start items-start gap-10 inline-flex">
             <Image
-                src="/icon.png"
-                alt="Fren Fren logo"
-                width={50}
+                src="/logo.png"
+                alt="TinyGarden logo"
+                width={150}
                 height={50}
                 priority
                 className="animate-fade-in absolute top-10 rounded-lg"
             />
 
             <div>
-                <div className="self-stretch text-black sugar text-[60px] md:text-[100px] font-bold font-['Zona Pro'] leading-none tracking-tight">
+                <div className="self-stretch text-black tifo-milano text-[60px] md:text-[100px] font-bold font-['Zona Pro'] leading-none tracking-tight">
                     privacy
                 </div>
-                <div className="self-stretch text-black sugar text-[60px] md:text-[100px] font-bold font-['Zona Pro'] leading-none tracking-tight -mt-4 md:-mt-10">
+                <div className="self-stretch text-black tifo-milano text-[60px] md:text-[100px] font-bold font-['Zona Pro'] leading-none tracking-tight -mt-4 md:-mt-10">
                     policy
                 </div>
             </div>
@@ -29,7 +29,7 @@ const PrivacyPolicy = () => {
                     Introduction
                 </div>
                 <div className="self-stretch text-black text-base font-normal font-['Zona Pro'] leading-normal">
-                    Fren Fren (Deadalus Systems). ("we," "us," or "our") is committed to protecting user privacy on our anonymous social platform. This Privacy Policy explains how we collect, use, and safeguard information in connection with our services. By using Fren Fren, you consent to the practices described herein. This policy applies to all users of our platform and associated services.
+                    TinyGarden (Deadalus Systems). ("we," "us," or "our") is committed to protecting user privacy on our anonymous social platform. This Privacy Policy explains how we collect, use, and safeguard information in connection with our services. By using TinyGarden, you consent to the practices described herein. This policy applies to all users of our platform and associated services.
                 </div>
             </div>
 
@@ -146,7 +146,7 @@ const PrivacyPolicy = () => {
                     Children's Privacy
                 </div>
                 <div className="self-stretch text-black text-base font-normal font-['Zona Pro'] leading-normal">
-                    Fren Fren is not intended for users under 17 years of age. We do not knowingly collect information from minors. If we become aware of underage usage, we will take immediate steps to delete associated data and restrict access.
+                    TinyGarden is not intended for users under 17 years of age. We do not knowingly collect information from minors. If we become aware of underage usage, we will take immediate steps to delete associated data and restrict access.
                 </div>
             </div>
 

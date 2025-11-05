@@ -1,5 +1,3 @@
-"use cleint"
-
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
@@ -17,8 +15,8 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Fren Fren - Connect with people around you",
-  description: "Connect and engage with people around you.",
+  title: "TinyGarden - Grow happy plants",
+  description: "Every plant deserves love. Transform your space into a thriving garden with TinyGarden.",
   // icons: { icon: "/icon.png", apple: "/icon.png" },
 };
 

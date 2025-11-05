@@ -31,25 +31,22 @@ const App = () => {
         backgroundRepeat: "no-repeat",
         backgroundPosition: "center",
         backgroundImage:
-          "url(/bg1.webp), radial-gradient(circle farthest-side at 50% 20%,rgba(204,252,126,.1),rgba(204,252,126,0) 81%)",
+          "radial-gradient(circle farthest-side at 50% 20%,rgba(7,242,105,.15),rgba(7,242,105,0) 81%)",
       }}
       className="bg-black flex flex-col items-center justify-start no-scrollbar max-h-screen overflow-hidden"
     >
-      <div className="relative w-full flex flex-col items-center justify-between pt-8 ">
+      <div className="relative w-full flex flex-col items-center justify-between pt-8 h-screen">
         <div className="w-full px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-48">
           <div className="w-full flex flex-row items-center justify-between gap-3 px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-48 z-30">
             <div className="flex justify-center items-center gap-1">
               <Image
                 src="/logo.png"
-                alt="fren fren logo"
+                alt="tinygarden logo"
                 width={110}
                 height={90}
                 priority
                 className="animate-fade-in"
               />
-              <div className="px-1 py-0.5 text-gray-300 text-[6px] border rounded-full">
-                LIVE
-              </div>
             </div>
 
             <div className="">
@@ -81,8 +78,8 @@ const App = () => {
                           className=""
                         >
                           <Link
-                            className="text-5xl text-[#07F269] hover:text-green-300 font-bold sugar"
-                            href="mailto:info@fren.ing"
+                            className="text-5xl text-[#07F269] hover:text-green-300 font-bold tifo-venezia"
+                            href="mailto:hello@tinygarden.app"
                           >
                             contact
                           </Link>
@@ -94,7 +91,7 @@ const App = () => {
                           className=""
                         >
                           <Link
-                            className="text-5xl text-[#07F269] hover:text-green-300 font-bold sugar"
+                            className="text-5xl text-[#07F269] hover:text-green-300 font-bold tifo-venezia"
                             href="/terms"
                           >
                             terms
@@ -107,7 +104,7 @@ const App = () => {
                           className=""
                         >
                           <Link
-                            className="text-5xl text-[#07F269] hover:text-green-300 font-bold sugar"
+                            className="text-5xl text-[#07F269] hover:text-green-300 font-bold tifo-venezia"
                             href="/privacy"
                           >
                             privacy
@@ -118,7 +115,7 @@ const App = () => {
                           <div
                             onClick={() => {
                               window.open(
-                                "https://apps.apple.com/app/id6740598014"
+                                "https://testflight.apple.com/join/SRBjxXBN"
                               );
                             }}
                             className="w-[50%] flex flex-row items-center justify-center gap-2 text-white text-sm font-bold bg-zinc-900 rounded-full px-5 md:px-8 py-3 cursor-pointer hover:bg-zinc-800"
@@ -129,20 +126,20 @@ const App = () => {
                               className="w-[20px]"
                             />
                           </div>
-                          <div
+                          {/* <div
                             onClick={() => {
                               window.open(
-                                "https://play.google.com/store/apps/details?id=com.deadalus.zone"
+                                "#"
                               );
                             }}
                             className="w-[50%] flex flex-row items-center justify-center gap-2 text-white text-sm font-bold bg-zinc-900 rounded-full px-5 md:px-8 py-3 cursor-pointer hover:bg-zinc-800"
                           >
                             <img
                               src="https://assets-global.website-files.com/65421ba658d708c99608a56e/6542299964ad9975e20c0b7a_Google-p-500.png"
-                              alt="apple"
+                              alt="google play"
                               className="w-[20px]"
                             />
-                          </div>
+                          </div> */}
                         </div>
                       </div>
                     </div>
@@ -152,7 +149,7 @@ const App = () => {
               <div className="flex flex-row gap-5 hidden md:flex">
                 <Link
                   className="text-sm text-[#07F269] hover:text-green-300 font-bold"
-                  href="mailto:hello@jelo.app"
+                  href="mailto:hello@tinygarden.app"
                 >
                   Contact
                 </Link>
@@ -179,35 +176,23 @@ const App = () => {
             className=" relative z-10 text-center mb-8 w-full flex flex-col items-center justify-center -top-24 md:top-0"
           >
             <div className="scale-75 mt-32 md:scale-100 text-white font-bold mb-2 flex flex-col relative w-fit flex justify-center items-center">
-              <Link href="https://forms.gle/BM1zLMZbVAhCXHJT6" className="w-fit flex flex-col items-center justify-center bg-[#1c1c1c] border border-[#2c2c2c] backdrop-blur-md text-white/80 text-xs rounded-full px-4 py-2">
-                Become an ambassador🌎
-              </Link>
               <div className="flex flex-col items-center justify-center gap-2">
-                <div className="flex">
-                  <span className="px-2 text-[60px] md:text-[120px] sugar">
-                    CONNECT,
-                  </span>
-                  <span className="px-2 text-[60px] md:text-[120px] sugar md:-mt-0">
-                    ENGAGE
-                  </span>
+                <div className="px-2 text-[60px] md:text-[200px] tifo-venezia">
+                  Grow happy
                 </div>
-                <div className="px-2 text-[60px] md:text-[120px] sugar -mt-10 md:-mt-24">
-                  ANONYMOUSLY
+                <div className="px-2 text-[60px] md:text-[200px] tifo-venezia -mt-10 md:-mt-36 -mb-16">
+                  plants
                 </div>
               </div>
-              <div className="px-2 text-[12px] md:text-[18px] -mt-2 md:-mt-10 relative md:w-[50%]">
-                Discover bustling hotspots🔥, local conversations💭, events🎟️,
-                and stories💔 happening right in your neighborhood! Never miss
-                what people are talking about in your city again!
+              <div className="px-2 text-[12px] md:text-[18px] mt-4 md:mt-8 relative md:w-[50%] text-center">
+                Transform your space into a thriving garden. Care for your plants with love, 
+                track their growth, and watch them flourish. Every plant deserves attention and care.
               </div>
             </div>
 
             <div className="flex flex-row items-center justify-center gap-1 md:gap-3 md:mt-5 z-50">
               <Link
-                onClick={() => {
-                  // 
-                }}
-                href={"https://apps.apple.com/app/id6740598014"}
+                href={"https://testflight.apple.com/join/SRBjxXBN"}
                 className="w-[140px] md:w-[160px] h-12 bg-white bg-opacity-10 backdrop-blur-md hover:bg-zinc-800 rounded-full flex items-center justify-center"
               >
                 <div className="flex flex-row items-center justify-center gap-2 text-white text-sm font-bold">
@@ -219,37 +204,26 @@ const App = () => {
                   <text>App Store</text>
                 </div>
               </Link>
-              <Link
+              {/* <Link
                 onClick={() => {
                   // 
                 }}
-                href={
-                  "https://play.google.com/store/apps/details?id=com.deadalus.zone"
-                }
+                href={"#"}
                 className="w-[140px] md:w-[160px] h-12 bg-white bg-opacity-10 backdrop-blur-md hover:bg-zinc-800 rounded-full flex items-center justify-center"
               >
                 <div className="flex flex-row items-center justify-center gap-2 text-white text-sm font-bold">
                   <img
                     src="https://assets-global.website-files.com/65421ba658d708c99608a56e/6542299964ad9975e20c0b7a_Google-p-500.png"
-                    alt="apple"
+                    alt="google play"
                     className="w-[20px]"
                   />
                   Play Store
                 </div>
-              </Link>
+              </Link> */}
             </div>
           </motion.div>
         </div>
-        {/* MAP */}
-        <div className="-mt-44">
-          <GlobeComp />
-        </div>
-        {/* FAQs */}
-        {/* <FAQ /> */}
-
-
       </div>
-
       {/* <PostHogTracker /> */}
     </div>
 
