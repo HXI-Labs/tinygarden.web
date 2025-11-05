@@ -177,10 +177,10 @@ const App = () => {
           >
             <div className="scale-75 mt-32 md:scale-100 text-white font-bold mb-2 flex flex-col relative w-fit flex justify-center items-center">
               <div className="flex flex-col items-center justify-center gap-2">
-                <div className="px-2 text-[60px] md:text-[200px] tifo-venezia">
+                <div className="px-2 text-[130px] md:text-[200px] tifo-venezia leading-none">
                   Grow happy
                 </div>
-                <div className="px-2 text-[60px] md:text-[200px] tifo-venezia -mt-10 md:-mt-36 -mb-16">
+                <div className="px-2 text-[130px] md:text-[200px] tifo-venezia md:-mt-10 -mb-1">
                   plants
                 </div>
               </div>
