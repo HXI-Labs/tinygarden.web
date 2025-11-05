@@ -1,0 +1,9 @@
+export const colors = {
+  ACCENT: "#FF6D3B",
+  ACCENT2: "#2A3242",
+  ACCENT3: "#00D632",
+  ACCENT4: "#152228",
+  BLUE: "#739EF1",
+  BACKGROUND: "#FFF8F3",
+  FOREGROUND: "#FFE8D3",
+};
