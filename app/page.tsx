@@ -33,7 +33,7 @@ const App = () => {
         backgroundImage:
           "radial-gradient(circle farthest-side at 50% 20%,rgba(7,242,105,.15),rgba(7,242,105,0) 81%)",
       }}
-      className="bg-black flex flex-col items-center justify-start no-scrollbar max-h-screen overflow-hidden"
+      className="bg-white flex flex-col items-center justify-start no-scrollbar max-h-screen overflow-hidden"
     >
       <div className="relative w-full flex flex-col items-center justify-between pt-8 h-screen">
         <div className="w-full px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-48">
@@ -42,7 +42,7 @@ const App = () => {
               <Image
                 src="/logo.png"
                 alt="tinygarden logo"
-                width={110}
+                width={140}
                 height={90}
                 priority
                 className="animate-fade-in"
@@ -68,7 +68,7 @@ const App = () => {
                   className={`flex md:hidden ${isOpen ? "animate-fade-in" : "animate-fade-out"
                     }`}
                 >
-                  <div className="absolute top-[100px] right-0 w-full h-[140px] z-50 px-8">
+                  <div className="absolute top-[100px] right-0 w-full h-[200px] z-50 px-8">
                     <div className="p-[3px] bg-gradient-to-b from-[#07F269] to-green-800 rounded-[42px]">
                       <div className="flex flex-col items-start justify-center h-fit gap-5 bg-black rounded-[40px] px-5 py-7">
                         <motion.div
@@ -78,7 +78,7 @@ const App = () => {
                           className=""
                         >
                           <Link
-                            className="text-5xl text-[#07F269] hover:text-green-300 font-bold tifo-venezia"
+                            className="text-5xl text-[#000] hover:text-green-300 font-bold tifo-venezia"
                             href="mailto:hello@tinygarden.app"
                           >
                             contact
@@ -91,7 +91,7 @@ const App = () => {
                           className=""
                         >
                           <Link
-                            className="text-5xl text-[#07F269] hover:text-green-300 font-bold tifo-venezia"
+                            className="text-5xl text-[#000] hover:text-green-300 font-bold tifo-venezia"
                             href="/terms"
                           >
                             terms
@@ -104,10 +104,23 @@ const App = () => {
                           className=""
                         >
                           <Link
-                            className="text-5xl text-[#07F269] hover:text-green-300 font-bold tifo-venezia"
+                            className="text-5xl text-[#000] hover:text-green-300 font-bold tifo-venezia"
                             href="/privacy"
                           >
                             privacy
+                          </Link>
+                        </motion.div>
+                        <motion.div
+                          initial={{ opacity: 0, x: -10 }}
+                          animate={{ opacity: 1, x: 0 }}
+                          transition={{ duration: 0.5 }}
+                          className=""
+                        >
+                          <Link
+                            className="text-5xl text-[#000] hover:text-green-300 font-bold tifo-venezia"
+                            href="/support"
+                          >
+                            support
                           </Link>
                         </motion.div>
 
@@ -148,19 +161,25 @@ const App = () => {
               )}
               <div className="flex flex-row gap-5 hidden md:flex">
                 <Link
-                  className="text-sm text-[#07F269] hover:text-green-300 font-bold"
+                  className="text-sm text-[#000] hover:text-green-300 font-bold"
                   href="mailto:hello@tinygarden.app"
                 >
                   Contact
                 </Link>
                 <Link
-                  className="text-sm text-[#07F269] hover:text-green-300 font-bold"
+                  className="text-sm text-[#000] hover:text-green-300 font-bold"
+                  href="/support"
+                >
+                  Support
+                </Link>
+                <Link
+                  className="text-sm text-[#000] hover:text-green-300 font-bold"
                   href="/terms"
                 >
                   Terms
                 </Link>
                 <Link
-                  className="text-sm text-[#07F269] hover:text-green-300 font-bold"
+                  className="text-sm text-[#000] hover:text-green-300 font-bold"
                   href="/privacy"
                 >
                   Privacy
@@ -175,7 +194,7 @@ const App = () => {
             transition={{ duration: 0.5 }}
             className=" relative z-10 text-center mb-8 w-full flex flex-col items-center justify-center -top-24 md:top-0"
           >
-            <div className="scale-75 mt-32 md:scale-100 text-white font-bold mb-2 flex flex-col relative w-fit flex justify-center items-center">
+            <div className="scale-75 mt-32 md:scale-100 text-[#07F269] font-bold mb-2 flex flex-col relative w-fit flex justify-center items-center">
               <div className="flex flex-col items-center justify-center gap-2">
                 <div className="px-2 text-[130px] md:text-[200px] tifo-venezia leading-none">
                   Grow happy
@@ -184,7 +203,7 @@ const App = () => {
                   plants
                 </div>
               </div>
-              <div className="px-2 text-[12px] md:text-[18px] mt-4 md:mt-8 relative md:w-[50%] text-center">
+              <div className="px-2 text-[12px] md:text-[18px] mt-4 md:mt-8 relative md:w-[50%] text-center text-black">
                 Transform your space into a thriving garden. Care for your plants with love, 
                 track their growth, and watch them flourish. Every plant deserves attention and care.
               </div>
