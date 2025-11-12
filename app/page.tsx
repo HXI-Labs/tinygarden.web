@@ -55,20 +55,23 @@ const App = () => {
                 className="relative w-8 h-8 focus:outline-none block md:hidden"
               >
                 <div
-                  className={`bg-white h-1 w-full rounded transition-all duration-300 transform ${isOpen ? "rotate-45 translate-y-2" : "translate-y-0"
-                    }`}
+                  className={`bg-white h-1 w-full rounded transition-all duration-300 transform ${
+                    isOpen ? "rotate-45 translate-y-2" : "translate-y-0"
+                  }`}
                 />
                 <div
-                  className={`bg-white h-1 w-full rounded transition-all duration-300 transform ${isOpen ? "-rotate-45 translate-y-1" : "translate-y-2"
-                    }`}
+                  className={`bg-white h-1 w-full rounded transition-all duration-300 transform ${
+                    isOpen ? "-rotate-45 translate-y-1" : "translate-y-2"
+                  }`}
                 />
               </button>
               {isOpen && (
                 <div
-                  className={`flex md:hidden ${isOpen ? "animate-fade-in" : "animate-fade-out"
-                    }`}
+                  className={`flex md:hidden ${
+                    isOpen ? "animate-fade-in" : "animate-fade-out"
+                  }`}
                 >
-                  <div className="absolute top-[100px] right-0 w-full h-[200px] z-50 px-8">
+                  <div className="absolute top-[100px] right-0 w-full h-[240px] z-50 px-8">
                     <div className="p-[3px] bg-gradient-to-b from-[#07F269] to-green-800 rounded-[42px]">
                       <div className="flex flex-col items-start justify-center h-fit gap-5 bg-black rounded-[40px] px-5 py-7">
                         <motion.div
@@ -121,6 +124,19 @@ const App = () => {
                             href="/support"
                           >
                             support
+                          </Link>
+                        </motion.div>
+                        <motion.div
+                          initial={{ opacity: 0, x: -10 }}
+                          animate={{ opacity: 1, x: 0 }}
+                          transition={{ duration: 0.5 }}
+                          className=""
+                        >
+                          <Link
+                            className="text-5xl text-[#000] hover:text-green-300 font-bold tifo-venezia"
+                            href="/eula"
+                          >
+                            eula
                           </Link>
                         </motion.div>
 
@@ -184,6 +200,12 @@ const App = () => {
                 >
                   Privacy
                 </Link>
+                <Link
+                  className="text-sm text-[#000] hover:text-green-300 font-bold"
+                  href="/eula"
+                >
+                  EULA
+                </Link>
               </div>
             </div>
           </div>
@@ -204,8 +226,9 @@ const App = () => {
                 </div>
               </div>
               <div className="px-2 text-[12px] md:text-[18px] mt-4 md:mt-8 relative md:w-[50%] text-center text-black">
-                Transform your space into a thriving garden. Care for your plants with love, 
-                track their growth, and watch them flourish. Every plant deserves attention and care.
+                Transform your space into a thriving garden. Care for your
+                plants with love, track their growth, and watch them flourish.
+                Every plant deserves attention and care.
               </div>
             </div>
 
@@ -245,7 +268,6 @@ const App = () => {
       </div>
       {/* <PostHogTracker /> */}
     </div>
-
   );
 };
 
