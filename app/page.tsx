@@ -144,7 +144,7 @@ const App = () => {
                           <div
                             onClick={() => {
                               window.open(
-                                "https://testflight.apple.com/join/SRBjxXBN"
+                                "https://apps.apple.com/gh/app/tinygarden-grow-happy-plants/id6754847686"
                               );
                             }}
                             className="w-[50%] flex flex-row items-center justify-center gap-2 text-white text-sm font-bold bg-zinc-900 rounded-full px-5 md:px-8 py-3 cursor-pointer hover:bg-zinc-800"
@@ -234,7 +234,9 @@ const App = () => {
 
             <div className="flex flex-row items-center justify-center gap-1 md:gap-3 md:mt-5 z-50">
               <Link
-                href={"https://testflight.apple.com/join/SRBjxXBN"}
+                href={
+                  "https://apps.apple.com/gh/app/tinygarden-grow-happy-plants/id6754847686"
+                }
                 className="w-[140px] md:w-[160px] h-12 bg-white bg-opacity-10 backdrop-blur-md hover:bg-zinc-800 rounded-full flex items-center justify-center"
               >
                 <div className="flex flex-row items-center justify-center gap-2 text-white text-sm font-bold">
