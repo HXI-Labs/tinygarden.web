@@ -237,7 +237,7 @@ const App = () => {
                 href={
                   "https://apps.apple.com/gh/app/tinygarden-grow-happy-plants/id6754847686"
                 }
-                className="w-[140px] md:w-[160px] h-12 bg-white bg-opacity-10 backdrop-blur-md hover:bg-zinc-800 rounded-full flex items-center justify-center"
+                className="w-[140px] md:w-[160px] h-12 bg-zinc-900 backdrop-blur-md hover:bg-zinc-800 rounded-full flex items-center justify-center"
               >
                 <div className="flex flex-row items-center justify-center gap-2 text-white text-sm font-bold">
                   <img
