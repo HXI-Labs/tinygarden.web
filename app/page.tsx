@@ -33,7 +33,7 @@ const App = () => {
         backgroundImage:
           "radial-gradient(circle farthest-side at 50% 20%,rgba(7,242,105,.15),rgba(7,242,105,0) 81%)",
       }}
-      className="bg-white flex flex-col items-center justify-start no-scrollbar max-h-screen overflow-hidden"
+      className="bg-white flex flex-col items-center justify-start min-h-screen overflow-auto"
     >
       <div className="relative w-full flex flex-col items-center justify-between pt-8 h-screen">
         <div className="w-full px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-48">
