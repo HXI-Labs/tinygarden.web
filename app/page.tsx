@@ -140,7 +140,7 @@ const App = () => {
                           </Link>
                         </motion.div>
 
-                        <div className="w-full flex flex-row items-center justify-center gap-1 md:gap-3 md:-mt-10">
+                        <div className="w-full flex flex-row items-center justify-center gap-2 md:gap-3 md:-mt-10">
                           <div
                             onClick={() => {
                               window.open(
@@ -155,20 +155,21 @@ const App = () => {
                               className="w-[20px]"
                             />
                           </div>
-                          {/* <div
+                          <div
                             onClick={() => {
                               window.open(
-                                "#"
+                                "https://forms.gle/YOUR_WAITLIST_FORM",
+                                "_blank"
                               );
                             }}
                             className="w-[50%] flex flex-row items-center justify-center gap-2 text-white text-sm font-bold bg-zinc-900 rounded-full px-5 md:px-8 py-3 cursor-pointer hover:bg-zinc-800"
                           >
                             <img
                               src="https://assets-global.website-files.com/65421ba658d708c99608a56e/6542299964ad9975e20c0b7a_Google-p-500.png"
-                              alt="google play"
+                              alt="android"
                               className="w-[20px]"
                             />
-                          </div> */}
+                          </div>
                         </div>
                       </div>
                     </div>
@@ -232,7 +233,7 @@ const App = () => {
               </div>
             </div>
 
-            <div className="flex flex-row items-center justify-center gap-1 md:gap-3 md:mt-5 z-50">
+            <div className="flex flex-col md:flex-row items-center justify-center gap-2 md:gap-3 md:mt-5 z-50">
               <Link
                 href={
                   "https://apps.apple.com/gh/app/tinygarden-grow-happy-plants/id6754847686"
@@ -245,25 +246,23 @@ const App = () => {
                     alt="apple"
                     className="w-[20px]"
                   />
-                  <text>App Store</text>
+                  <span>App Store</span>
                 </div>
               </Link>
-              {/* <Link
-                onClick={() => {
-                  // 
-                }}
-                href={"#"}
-                className="w-[140px] md:w-[160px] h-12 bg-white bg-opacity-10 backdrop-blur-md hover:bg-zinc-800 rounded-full flex items-center justify-center"
+              <Link
+                href="https://forms.gle/AdCtE7p4uPXTaYA16"
+                target="_blank"
+                className="w-[160px] md:w-[180px] h-12 bg-zinc-900 backdrop-blur-md hover:bg-zinc-800 rounded-full flex items-center justify-center"
               >
                 <div className="flex flex-row items-center justify-center gap-2 text-white text-sm font-bold">
                   <img
                     src="https://assets-global.website-files.com/65421ba658d708c99608a56e/6542299964ad9975e20c0b7a_Google-p-500.png"
-                    alt="google play"
+                    alt="android"
                     className="w-[20px]"
                   />
-                  Play Store
+                  <span>Join Waitlist</span>
                 </div>
-              </Link> */}
+              </Link>
             </div>
           </motion.div>
         </div>
