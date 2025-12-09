@@ -1,28 +1,13 @@
 "use client";
 
-import React, { Suspense, useEffect, useState } from "react";
+import React, { useState } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import dynamic from "next/dynamic";
-import { track } from "@vercel/analytics";
-// import { useSearchParams } from "next/navigation";
-import PostHogTracker from "./components/PostHogTracker";
-
-const GlobeComp = dynamic(() => import("./components/globe"), { ssr: false });
 
 const App = () => {
   const [isOpen, setIsOpen] = useState(false);
   const toggleMenu = () => setIsOpen(!isOpen);
-
-  // const searchParams = useSearchParams();
-  // const ref = searchParams.get("ref");
-
-  // useEffect(() => {
-  //   if (ref) {
-  //     track("Referral", { ref });
-  //   }
-  // }, [ref]);
 
   return (
     <div
@@ -30,8 +15,6 @@ const App = () => {
         backgroundSize: "cover",
         backgroundRepeat: "no-repeat",
         backgroundPosition: "center",
-        backgroundImage:
-          "radial-gradient(circle farthest-side at 50% 20%,rgba(7,242,105,.15),rgba(7,242,105,0) 81%)",
       }}
       className="bg-white flex flex-col items-center justify-start min-h-screen overflow-auto"
     >
@@ -217,23 +200,23 @@ const App = () => {
             transition={{ duration: 0.5 }}
             className=" relative z-10 text-center mb-8 w-full flex flex-col items-center justify-center -top-24 md:top-0"
           >
-            <div className="scale-75 mt-32 md:scale-100 text-[#07F269] font-bold mb-2 flex flex-col relative w-fit flex justify-center items-center">
+            <div className="scale-75 mt-32 md:scale-100 text-[#000] font-bold mb-2 flex flex-col relative w-fit flex justify-center items-center">
               <div className="flex flex-col items-center justify-center gap-2">
-                <div className="px-2 text-[130px] md:text-[200px] tifo-venezia leading-none">
+                <div className="px-2 text-[120px] md:text-[150px] font-black leading-none">
                   Grow happy
                 </div>
-                <div className="px-2 text-[130px] md:text-[200px] tifo-venezia md:-mt-10 -mb-1">
+                <div className="px-2 text-[120px] md:text-[150px] font-black md:-mt-10 -mb-1">
                   plants
                 </div>
               </div>
-              <div className="px-2 text-[12px] md:text-[18px] mt-4 md:mt-8 relative md:w-[50%] text-center text-black">
+              <div className="px-2 text-[22px] md:text-[18px] mt-4 md:mt-8 relative md:w-[50%] text-center text-black">
                 Transform your space into a thriving garden. Care for your
                 plants with love, track their growth, and watch them flourish.
                 Every plant deserves attention and care.
               </div>
             </div>
 
-            <div className="flex flex-col md:flex-row items-center justify-center gap-2 md:gap-3 md:mt-5 z-50">
+            <div className="flex flex-col md:flex-row items-center justify-center gap-2 md:gap-3 md:my-10 z-50 mb-10">
               <Link
                 href={
                   "https://apps.apple.com/gh/app/tinygarden-grow-happy-plants/id6754847686"
@@ -263,6 +246,63 @@ const App = () => {
                   <span>Join Waitlist</span>
                 </div>
               </Link>
+            </div>
+
+            <div className="flex flex-col items-center justify-center gap-2">
+              <img src="/phone.png" alt="globe" className="w-[300px]" />
+            </div>
+
+            <div className="flex flex-flex items-center justify-center gap-2 my-10">
+              <Link
+                href="https://x.com/tinygardenapp"
+                target="_blank"
+                className="text-sm text-[#000] hover:text-green-800 font-bold"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  className="w-4 h-4"
+                >
+                  <path d="M17.53 3H21.25L14.31 10.62L22.48 21H16.16L11.16 14.53L5.47 21H1.75L9.07 12.85L1.17 3H7.65L12.22 8.91L17.53 3ZM16.39 19.19H18.18L7.18 4.71H5.27L16.39 19.19Z" />
+                </svg>
+              </Link>
+              <Link
+                href="https://instagram.com/tinygarden.app"
+                target="_blank"
+                className="text-sm text-[#000] hover:text-green-800 font-bold"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="w-4 h-4"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <circle cx="17.5" cy="6.5" r="1.5" />
+                </svg>
+              </Link>
+            </div>
+
+            <div className="flex flex-flex items-center justify-center gap-2 mb-10 text-sm text-zinc-500">
+              &copy; {new Date().getFullYear()} TinyGarden by{" "}
+              <a
+                href="https://hxilabs.com/"
+                target="_blank"
+                className="text-zinc-900 hover:text-green-800"
+              >
+                HXI Labs
+              </a>
+              . All rights reserved.
             </div>
           </motion.div>
         </div>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
-import { Analytics } from "@vercel/analytics/react"
+import { Analytics } from "@vercel/analytics/react";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -16,7 +16,8 @@ const geistMono = localFont({
 
 export const metadata: Metadata = {
   title: "TinyGarden - Grow happy plants",
-  description: "Every plant deserves love. Transform your space into a thriving garden with TinyGarden.",
+  description:
+    "Every plant deserves love. Transform your space into a thriving garden with TinyGarden.",
   // icons: { icon: "/icon.png", apple: "/icon.png" },
 };
 
@@ -30,7 +31,6 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-
         {children}
         <Analytics />
       </body>
